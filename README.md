@@ -45,7 +45,7 @@ https://drive.google.com/file/d/1A8aKSeOosPZfy3xk4bgIhA5vqtuaqFgk/view?usp=drive
 https://drive.google.com/file/d/1zbdx8bvvXrjVJ87u8UDKC7zrGrO9htc-/view?usp=drivesdk
 
 ## deployment link
-https://bookverse-20.vercel.app/
+https://bookverse-backend1.onrender.com/
 
 ## video link
 https://drive.google.com/file/d/1tj78nRlVgoWfYTgrJpGEek13V_Cgf51S/view?usp=drivesdk
